@@ -88,8 +88,11 @@
         <div class="panel"><h2>P&amp;L by pair</h2><div id="pairs"></div></div>
         <div class="panel"><h2>AI trade coach</h2>
           <div id="coach"></div>
-          <div class="row"><input id="apiKey" type="password" placeholder="Optional Anthropic API key (kept in this tab only)"><button id="askAI">Ask LLM</button></div>
-          <div id="llm" class="llm"></div>
+         <details class="adv"><summary>Enhanced LLM review (optional)</summary>
+  <p class="note">The coach above runs in your browser and needs no key. For an extra written review from an LLM, paste your own Anthropic API key. It stays in this tab and is sent only to Anthropic.</p>
+  <div class="row"><input id="apiKey" type="password" placeholder="Anthropic API key" autocomplete="off"><button id="askAI">Ask LLM</button></div>
+  <div id="llm" class="llm"></div>
+</details>
         </div>
       </div>
     </section>

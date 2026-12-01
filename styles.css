@@ -52,3 +52,4 @@ svg{width:100%;height:auto;display:block}
 .chart{height:380px}.chartbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}.chartbar h2{margin:0}
 .seg{display:inline-flex}.seg button{border-radius:0;padding:4px 10px}.seg button:first-child{border-radius:4px 0 0 4px}.seg button:last-child{border-radius:0 4px 4px 0}.seg button.on{background:var(--accent);border-color:var(--accent);color:#fff}
 .foot{border-top:1px solid var(--line);padding:12px 16px;color:var(--mute);font-size:11px;text-align:center}
+.adv{margin-top:12px;border-top:1px solid var(--line);padding-top:10px}.adv summary{cursor:pointer;color:var(--mute)}.adv summary:hover{color:var(--text)}
