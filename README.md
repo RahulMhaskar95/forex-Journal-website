@@ -1,1 +1,0 @@
-# Forex journaling website ( static)
