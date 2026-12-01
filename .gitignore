@@ -1,7 +1,0 @@
-node_modules/
-backend/target/
-.idea/
-.vscode/
-*.log
-.env
-.DS_Store
